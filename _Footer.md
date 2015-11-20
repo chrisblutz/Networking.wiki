@@ -1,0 +1,1 @@
+LutzBlox's Networking Library is ©2015, licensed under the <a href="http://www.apache.org/licenses/LICENSE-2.0.txt">Apache License, Version 2.0</a>.
