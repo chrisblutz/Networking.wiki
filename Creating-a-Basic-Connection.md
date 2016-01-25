@@ -1,4 +1,3 @@
-## Creating a Basic Connection ##
 LSNL provides two basic classes that you will need: `Server` and `Client`.
 #### To start: ####
 In your server-side code, create a server object.  The `Server` constructor we will use in this example requires two parameters: the server name and the port on which to listen for connections.  For this example, we will call the server _BasicExample_ and open it on port _12345_:
