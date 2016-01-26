@@ -54,6 +54,8 @@ Finally, to start the server and begin accepting client connections, call `start
 server.start();
 ```
 
+_See [here](https://github.com/LutzBlox/Networking/wiki/Creating-a-Basic-Connection---Finalized-Server-Code) for the finalized server-side code._
+
 #### The Client ####
 
 In your client-side code, create a client object and pass it the IP address to connect to and the port to use on that IP.  For this example we will assume that both sides are running on the same computer, so we will use _localhost_ as the IP, and the server opened on port _12345_, so we'll use that here as well:
