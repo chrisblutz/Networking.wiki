@@ -1,5 +1,5 @@
 LSNL provides two basic classes that you will need: `Server` and `Client`.
-#### To start: ####
+#### The Server: ####
 In your server-side code, create a server object.  The `Server` constructor we will use in this example requires two parameters: the server name and the port on which to listen for connections.  For this example, we will call the server _BasicExample_ and open it on port _12345_:
 
 ```java
@@ -51,9 +51,67 @@ public void onReceive(Connection connection, Packet packet) {
 Finally, to start the server and begin accepting client connections, call `start()`:
 
 ```java
-server.start()
+server.start();
 ```
 
 #### The Client ####
 
-_Coming soon!_
+In your client-side code, create a client object and pass it the IP address to connect to and the port to use on that IP.  For this example we will assume that both sides are running on the same computer, so we will use _localhost_ as the IP, and the server opened on port _12345_, so we'll use that here as well:
+
+```java
+Client client = new Client("localhost", 12345);
+```
+
+Next, we need to add a `ClientListener` to listen for packets sent from the server:
+
+```java
+client.addNetworkListener(new ClientListener() {
+
+    @Override
+    public void onReceive(Connection connection, Packet packet) {
+        
+    }
+
+    @Override
+    public void onConnect(Packet packet) {
+        
+    }
+
+    @Override
+    public void onTimeout(Connection connection) {
+        
+    }
+});
+```
+
+For this example we will need two methods: `onConnect()` and `onReceive()`.  `onConnect()` is called when the first packet is received from the server (this is the same packet passed through the server's `onConnect()` method).  The `onReceive()` method is called for every packet received after the first.  Just like in the server, we will reply to a packet with another empty packet:
+
+```java
+@Override
+public void onReceive(Connection connection, Packet packet) {
+    
+    // Read data from the received packet here
+
+    Packet p = new Packet();
+    // Add data to the packet here
+
+    connection.sendPacket(p, true);
+}
+
+@Override
+public void onConnect(Packet packet) {
+    
+    // Read data from the first received packet here
+
+    Packet p = new Packet();
+    // Add data to the packet here
+
+    connection.sendPacket(p, true);
+}
+```
+
+Finally, to start the client and attempt a connection, call `connect()`:
+
+```java
+client.connect();
+```
