@@ -117,3 +117,5 @@ Finally, to start the client and attempt a connection, call `connect()`:
 ```java
 client.connect();
 ```
+
+_See [here](https://github.com/LutzBlox/Networking/wiki/Creating-a-Basic-Connection---Finalized-Client-Code) for the finalized client-side code._
