@@ -54,7 +54,7 @@ Finally, to start the server and begin accepting client connections, call `start
 server.start();
 ```
 
-_See [here](https://github.com/LutzBlox/Networking/wiki/Creating-a-Basic-Connection---Finalized-Server-Code) for the finalized server-side code._
+_See [here](https://github.com/LutzBlox/Networking/wiki/Creating-a-Basic-Connection-%28Finalized-Server-Code%29) for the finalized server-side code._
 
 #### The Client ####
 
