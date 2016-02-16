@@ -3,7 +3,7 @@ LSNL provides two basic classes that you will need: `Server` and `Client`.
 In your server-side code, create a server object.  The `Server` constructor we will use in this example requires two parameters: the server name and the port on which to listen for connections.  For this example, we will call the server _BasicExample_ and open it on port _12345_:
 
 ```java
-Server server = new Server("BasicExample", 12345);
+Server server = new Server(12345, "BasicExample");
 ```
 
 The client and server will communicate with `Packets`.  A packet is basically a map of data that is sent over a `Connection`.  To receive packets or reply to them, we need to add a `ServerListener`:
