@@ -8,7 +8,7 @@ server.addErrorReporter(reporter);
 
 ##Types of Error Reporters##
 
-**Default Reporter:**
+**Default Reporters:**
 
 These reporters write their errors to the `System.out` print stream.  An instance can be obtained by calling the appropriate method in `ErrorReporterFactory`:
 
