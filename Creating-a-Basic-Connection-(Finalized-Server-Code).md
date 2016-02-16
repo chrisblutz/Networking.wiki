@@ -1,5 +1,5 @@
 ```java
-Server server = new Server(12345);
+Server server = new Server("BasicExample", 12345);
 server.addNetworkListener(new ServerListener() {
 
     @Override
