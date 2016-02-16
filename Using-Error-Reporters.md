@@ -30,7 +30,7 @@ reporter = ErrorReporterFactory.newInstance(outputStream);
 
 **Print Stream Reporters:**
 
-These reporters write their errors to a specified `PrintStream`.  An instance can be obtained by either calling the constructor or calling the appropriate method in `ErrorReporterFactory`:
+These reporters write their errors to a specified print stream.  An instance can be obtained by either calling the constructor or calling the appropriate method in `ErrorReporterFactory`:
 
 ```java
 ErrorReporter reporter = new PrintStreamErrorReporter(printStream);
