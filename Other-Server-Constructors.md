@@ -1,6 +1,6 @@
 The `Server` class contains three other constructors besides the two-argument port and name constructor:
 
-####Maximum Connections Constructor:####
+####*Port*, *Name*, and *Maximum Connections* Constructor:####
 
 This constructor allows a developer to set the maximum number of concurrent connections allowed to a server at any one time.  If another connection is attempted, it will be rejected.
 
@@ -8,7 +8,7 @@ This constructor allows a developer to set the maximum number of concurrent conn
 Server server = new Server(12345, "Example", 20);
 ```
 
-####Failed Client Check Time Constructor:####
+####*Port*, *Name*, and *Failed Client Check Rate* Constructor:####
 
 This constructor allows a developer to set an interval in milliseconds at which the server will check for failed/disconnected clients.  When one is detected, it will be removed and its respective method will be called in any `ServerListeners` attached to the server.
 
@@ -16,7 +16,7 @@ This constructor allows a developer to set an interval in milliseconds at which 
 Server server = new Server(12345, "Example", 5000);
 ```
 
-####Combination Constructor:####
+####*Port*, *Name*, *Maximum Connections*, and *Failed Client Check Rate* Constructor:####
 
 This constructor allows a developer to set both the maximum number of connections allowed and an interval at which to check for failed clients.
 
