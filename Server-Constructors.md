@@ -1,4 +1,12 @@
-The `Server` class contains three other constructors besides the two-argument port and name constructor:
+The `Server` class contains four different constructors that allow for several optional parameters.
+
+####*Port* and *Name* Constructor:####
+
+This is the most basic constructor in the `Server` class.  It allows a developer to set the port a server will open on and the name of the server.
+
+```java
+Server server = new Server(12345, "Example);
+```
 
 ####*Port*, *Name*, and *Maximum Connections* Constructor:####
 
