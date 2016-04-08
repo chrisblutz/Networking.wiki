@@ -1,4 +1,4 @@
-*This page needs to be updated to fit current development!*
+**This page needs to be updated to fit current development!**
 
 LSNL provides two basic classes that you will need: `Server` and `Client`.
 #### The Server: ####
