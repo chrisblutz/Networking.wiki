@@ -1,3 +1,5 @@
+**This page needs to be updated to fit current development!**
+
 Occasionally, the network or the library may fail with errors, which can cause issues for programs if they are not dealt with.  To catch these errors, you can add error reporters to servers and clients, which will report the error to a specified output destination.
 
 To add an error reporter, call the `addErrorReporter()` method on the server or client:
