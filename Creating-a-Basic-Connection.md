@@ -1,9 +1,11 @@
+*This page needs to be updated to fit current development!*
+
 LSNL provides two basic classes that you will need: `Server` and `Client`.
 #### The Server: ####
-In your server-side code, create a server object.  The `Server` constructor we will use in this example requires two parameters: the server name and the port on which to listen for connections.  For details on the all of the `Server` constructors, see [here](https://github.com/LutzBlox/Networking/wiki/Server-Constructors).  For this example, we will call the server _BasicExample_ and open it on port _12345_:
+In your server-side code, create a server object.  The `Server` constructor we will use in this example requires two parameters: the server name and the port on which to listen for connections.  For details on the all of the `Server` constructors, see [here](https://github.com/LutzBlox/Networking/wiki/Server-Constructors).  For this example, we will call the server _BasicExampleServer_ and open it on port _12345_:
 
 ```java
-Server server = new Server(12345, "BasicExample");
+Server server = new Server(12345, "BasicExampleServer");
 ```
 
 The client and server will communicate with `Packets`.  A packet is basically a map of data that is sent over a `Connection`.  To receive packets or reply to them, we need to add a `ServerListener`:
@@ -58,7 +60,7 @@ _See <a href="https://github.com/LutzBlox/Networking/wiki/Creating-a-Basic-Conne
 
 #### The Client ####
 
-In your client-side code, create a client object and pass it the IP address to connect to and the port to use on that IP.  For this example we will assume that both sides are running on the same computer, so we will use _localhost_ as the IP, and the server opened on port _12345_, so we'll use that here as well:
+In your client-side code, create a client object and pass it the IP address to connect to, the port to use on that IP, and a name for the client.  For this example we will assume that both sides are running on the same computer, so we will use _localhost_ as the IP, and the server opened on port _12345_, so we'll use that here as well:
 
 ```java
 Client client = new Client("localhost", 12345);
