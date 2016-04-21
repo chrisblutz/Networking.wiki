@@ -16,3 +16,7 @@ Packet p = new Packet();
 server.sendPacket(p, false);
 ```
 SNL uses a multi-threaded approach, so latency or connection failures will not cause programs to hang.  It also allows developers to respond to different errors such as network timeouts easily.
+
+SNL provides special client and server objects that offer further functionality, such as the `RelayClient` and `RelayServer`, which allow packets to be sent from one client to another by relaying them through a central server.
+
+For instructions or tutorials, see How to Use.
