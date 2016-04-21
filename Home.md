@@ -1,4 +1,11 @@
-# LutzBlox's Simplified Networking Library #
-<!--Travis CI Build Status: <a href="https://travis-ci.org/LutzBlox/Networking" target="_blank"><img src="https://travis-ci.org/LutzBlox/Networking.svg?branch=master" alt="Travis CI Build Status"/></a>-->
-## Getting Started ##
-For a basic tutorial on the basics of LSNL, see the [Creating a Basic Connection](https://github.com/LutzBlox/Networking/wiki/Creating-a-Basic-Connection) tutorial.
+# Simplified Networking Library #
+## What is the Simplified Networking Library (SNL)? ##
+The Simplified Networking Library aims to make sending data between servers and clients much easier than in basic Java.  It allows developers to focus more on the backbone of their program, rather than the networking code.
+For instance, it can convert entire loops of `Socket` calls to a few easy-to-use lines of code:
+```java
+Server server = new Server(12345, "Test Server");
+server.addNetworkListener(new ServerListener(){
+   // ...
+}
+server.start();
+```
