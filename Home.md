@@ -15,3 +15,4 @@ Packet p = new Packet();
 // ...
 server.sendPacket(p, false);
 ```
+SNL uses a multi-threaded approach, so latency or connection failures will not cause programs to hang.  It also allows developers to respond to different errors such as network timeouts easily.
