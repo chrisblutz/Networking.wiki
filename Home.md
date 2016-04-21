@@ -9,3 +9,9 @@ server.addNetworkListener(new ServerListener(){
 }
 server.start();
 ```
+Data packets in SNL are stored as `Packet` objects, which are easy to manipulate, and data can be sent across a connection by using one method call.
+```java
+Packet p = new Packet();
+// ...
+server.sendPacket(p, false);
+```
