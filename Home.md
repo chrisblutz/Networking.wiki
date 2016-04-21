@@ -1,5 +1,5 @@
 # Simplified Networking Library #
-## What is the Simplified Networking Library (SNL)? ##
+### What is the Simplified Networking Library (SNL)? ###
 The Simplified Networking Library aims to make sending data between servers and clients much easier than in basic Java.  It allows developers to focus more on the backbone of their program, rather than the networking code.
 For instance, it can convert entire loops of `Socket` calls to a few easy-to-use lines of code:
 ```java
