@@ -2,6 +2,7 @@
  - [Setting up the Server](#setting-up-the-server)
    - [Branching Listeners](#branching-listeners)
  - [Setting up the Client](#setting-up-the-client)
+ - [Sending Data](#sending-data)
  - [Using Error Reporters](#using-error-reporters)
 
 -
@@ -93,6 +94,9 @@ Packet packet = new Packet();
 Client.addBranchCommandPacketData(packet, "test-branch");
 ```
 When the server receives the packet created above, it will automatically find the `test-branch` branching listener and set the connection to that listener instead of the default server listener.
+
+-
+###Sending Data###
 
 -
 ###Setting up the Client###
