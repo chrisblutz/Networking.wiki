@@ -1,6 +1,7 @@
 ###Contents###
  - [Setting up the Server](#setting-up-the-server)
- - [Setting up the Client](#Setting up the Client)
+ - [Setting up the Client](#setting-up-the-client)
+ - [Using Error Reporters](#using-error-reporters)
 
 -
 ###Setting up the Server###
