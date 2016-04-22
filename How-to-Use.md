@@ -1,5 +1,6 @@
 ###Contents###
  - [Setting up the Server](#Setting up the Server)
+ - [Setting up the Client](#Setting up the Client)
 
 -
 ###Setting up the Server###
