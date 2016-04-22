@@ -56,6 +56,24 @@ server.start();
 ```
 
 ####Branching Listeners####
+SNL provides a way to branch listeners for certain connections.  Branching listeners allows programs to split different kinds of connections into different listeners, reducing the need for multiple `if` statements inside one listener to simply determine the type of each connection.  For instance, if one connection was being used to update data on the server, while another was being used to retrieve data for a client program, these two connections could be branched off into two different `ServerListener` objects.
+
+The `BranchRegistry` class contains all of the methods needed to deal with branching.  To create a branch, a branch ID and a `BranchingServerListener` are needed.
+```java
+BranchRegistry.registerBranchId("test-branch", new BranchingServerListener(){
+    // See below for methods
+});
+```
+The `BranchingServerListener` class only requires three methods to be implemented: `onReceive()`, `onTimeout()`, and `onClientFailure()`.  These methods operate identically to their counterparts in the default `ServerListener` interface.  The branching listener does not provide an `onConnect()` method, however, because the original server listener would have sent the client the first packet.  The branch does not happen until the server receives the first packet from the client (although the branch command can be sent at any point after the first packet and branching will still occur).
+
+To branch a client, the server needs to receive a packet telling it which branch to add the connection to.  The `Client` class contains a method to do this.  All it needs is the branch ID and a packet to add the data to.
+```java
+Packet packet = new Packet();
+// Add other data
+Client.addBranchCommandPacketData(packet, "test-branch");
+```
+When the server receives the packet created above, it will automatically find the `test-branch` branching listener and set the connection to that listener instead of the default server listener.
+
 -
 ###Setting up the Client###
 To set up the `Client` object, all you need is the IP to connect to, the port to connect on, and the name of the client (for identification).
