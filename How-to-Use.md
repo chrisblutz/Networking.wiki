@@ -140,6 +140,7 @@ client.connect();
 
 -
 ###Sending Data###
+_Coming soon!_
 
 -
 ###Using Error Reporters###
