@@ -1,9 +1,9 @@
 ###Contents###
- - [Setting up the Server](#setting-up-server)
+ - [Setting up the Server](#setting-up-the-server)
  - [Setting up the Client](#Setting up the Client)
 
 -
-###(#setting-up-server)Setting up the Server###
+###Setting up the Server###
 To set up an SNL `Server` object, all you need is the server's name (for identification) and the port you want to open the server on.
 First, create the `Server` object by calling one of its constructors.  Here, we will use the most basic constructor that just takes a port and a name.
 ```java
