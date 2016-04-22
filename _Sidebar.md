@@ -1,2 +1,2 @@
  - [Home](https://github.com/chrisblutz/Networking/wiki)
- - [How to Use](https://github.com/chrisblutz/Networking/wiki/How
+ - [How to Use](https://github.com/chrisblutz/Networking/wiki/How-to-Use)
