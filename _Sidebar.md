@@ -1,2 +1,3 @@
  - [Home](https://github.com/chrisblutz/Networking/wiki)
+ - [How to Install](https://github.com/chrisblutz/Networking/wiki/How-to-Install)
  - [How to Use](https://github.com/chrisblutz/Networking/wiki/How-to-Use)
