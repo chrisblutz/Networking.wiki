@@ -90,3 +90,15 @@ To connect the client to the server at the specified IP on the specified port, c
 client.connect();
 ```
 -
+###Using Error Reporters###
+Occasionally, clients or servers will throw errors, and SNL provides the `ErrorReporter` class to allow these to be outputted.  To add an error reporter to a client or a server, call the `addErrorReporter()`:
+```java
+client.addErrorReporter(reporter);
+```
+There are a few kinds of reporters that allow errors to be outputted to different locations, including files, `PrintStreams`, or other output streams.
+
+ - **Standard `System.err` Reporter**: This reporter allows output to be printed to the standard `System.err` stream.  It can be obtained by calling `ErrorReporterFactory.newInstance()`.
+ - **`StreamErrorReporter`**: This error reporter allows output to be printed to an `OutputStream`.  The easiest way to obtain an instance is to call `ErrorReporterFactory.newInstance(outputStream)`.
+ - **`PrintStreamErrorReporter`**: This error reporter allows output to be printed to a `PrintStream`.  The easiest way to obtain an instance is to call `ErrorReporterFactory.newInstance(printStream)`.
+ - **`FileErrorReporter`**: This error reporter allows output to be printed to a file.  The easiest way to obtain an instance is to call `ErrorReporterFactory.newInstance(file)`.
+-
