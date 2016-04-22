@@ -65,8 +65,28 @@ BranchRegistry.registerBranchId("test-branch", new BranchingServerListener(){
 });
 ```
 The `BranchingServerListener` class only requires three methods to be implemented: `onReceive()`, `onTimeout()`, and `onClientFailure()`.  These methods operate identically to their counterparts in the default `ServerListener` interface.  The branching listener does not provide an `onConnect()` method, however, because the original server listener would have sent the client the first packet.  The branch does not happen until the server receives the first packet from the client (although the branch command can be sent at any point after the first packet and branching will still occur).
+The final `BranchRegistry` call should look something like this:
+```java
+BranchRegistry.registerBranchId("test-branch", new BranchingServerListener(){    
+    
+    @Override
+    public void onReceive(Connection c, Packet p){
+        
+    }
+    
+    @Override
+    public void onTimeout(Connection c){
+        
+    }
+    
+    @Override
+    public void onClientFailure(Connection c){
+        
+    }
+});
+```
 
-To branch a client, the server needs to receive a packet telling it which branch to add the connection to.  The `Client` class contains a method to do this.  All it needs is the branch ID and a packet to add the data to.
+To tell it to branch a client, the server needs to receive a packet telling it which branch to add the connection to.  The `Client` class contains a method to do this.  All it needs is the branch ID and a packet to add the data to.
 ```java
 Packet packet = new Packet();
 // Add other data
