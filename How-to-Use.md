@@ -96,9 +96,6 @@ Client.addBranchCommandPacketData(packet, "test-branch");
 When the server receives the packet created above, it will automatically find the `test-branch` branching listener and set the connection to that listener instead of the default server listener.
 
 -
-###Sending Data###
-
--
 ###Setting up the Client###
 To set up the `Client` object, all you need is the IP to connect to, the port to connect on, and the name of the client (for identification).
 ```java
@@ -140,6 +137,10 @@ To connect the client to the server at the specified IP on the specified port, c
 ```java
 client.connect();
 ```
+
+-
+###Sending Data###
+
 -
 ###Using Error Reporters###
 Occasionally, clients or servers will throw errors, and SNL provides the `ErrorReporter` class to allow these to be outputted.  To add an error reporter to a client or a server, call the `addErrorReporter()`:
