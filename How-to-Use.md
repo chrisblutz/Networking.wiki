@@ -1,5 +1,6 @@
 ###Contents###
  - [Setting up the Server](#setting-up-the-server)
+   - [Branching Listeners](#branching-listeners)
  - [Setting up the Client](#setting-up-the-client)
  - [Using Error Reporters](#using-error-reporters)
 
@@ -53,6 +54,8 @@ To start the server, call the `start()` method.  This will open the server's lis
 ```java
 server.start();
 ```
+
+####Branching Listeners####
 -
 ###Setting up the Client###
 To set up the `Client` object, all you need is the IP to connect to, the port to connect on, and the name of the client (for identification).
