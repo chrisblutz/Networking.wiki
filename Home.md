@@ -20,5 +20,5 @@ SNL uses a multi-threaded approach, so latency or connection failures will not c
 SNL provides special client and server objects that offer further functionality, such as the `RelayClient` and `RelayServer`, which allow packets to be sent from one client to another by relaying them through a central server.
 
 
-For a guide on installation and setup, see _How to Install_.  
+For a guide on installation and setup, see [How to Install](https://github.com/chrisblutz/Networking/wiki/How-to-Install).  
 For instructions or tutorials, see [How to Use](https://github.com/chrisblutz/Networking/wiki/How-to-Use).
