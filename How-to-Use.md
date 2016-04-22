@@ -101,4 +101,5 @@ There are a few kinds of reporters that allow errors to be outputted to differen
  - **`StreamErrorReporter`**: This error reporter allows output to be printed to an `OutputStream`.  The easiest way to obtain an instance is to call `ErrorReporterFactory.newInstance(outputStream)`.
  - **`PrintStreamErrorReporter`**: This error reporter allows output to be printed to a `PrintStream`.  The easiest way to obtain an instance is to call `ErrorReporterFactory.newInstance(printStream)`.
  - **`FileErrorReporter`**: This error reporter allows output to be printed to a file.  The easiest way to obtain an instance is to call `ErrorReporterFactory.newInstance(file)`.
+
 -
