@@ -140,7 +140,7 @@ client.connect();
 
 -
 ###Sending Data###
-_Coming soon!_
+The `Connection` class provides the `sendPacket()` method to allow developers to send data.  However, the `Client` and `Server`
 
 -
 ###Using Error Reporters###
